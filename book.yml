@@ -1,0 +1,20 @@
+slug: al-ihtijaj
+source_id: 17932
+source_key: "17932-ar-ehetejaj"
+title:
+  original: "الإحتجاج"
+  en: "Al-Ihtijaj"
+author:
+  original: "ابومنصور احمد بن علی طبرسی ( صاحب احتجاج )"
+language: "ar"
+volume_count: 2
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
