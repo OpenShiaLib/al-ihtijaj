@@ -10,6 +10,10 @@ language: "ar"
 volume_count: 2
 license: free-publication (as declared by the collection; verify per volume before redistribution)
 status: published
+source_frozen: true
+canonical_baseline: "canonical-v1"
+frozen_at: "2026-12-19"
+canonical_fingerprint: "c545a9f10735e386b97de379cbcd17a156af3a1bd1a522c9d1c51252b32a0131"
 outputs:
   web: planned   # Astro static site from content/
   pdf: planned   # context-lmtx, printable
